@@ -11,7 +11,7 @@ from config import Settings
 st.set_page_config(page_title="Autonomous Research Agent", page_icon="🤖", layout="wide")
 
 settings = Settings()
-
+st.write("Loaded key:", settings.openai_api_key[:8] if settings.openai_api_key else "NONE")
 
 def api_test_status(api_key: str, model: str):
     if not api_key:
